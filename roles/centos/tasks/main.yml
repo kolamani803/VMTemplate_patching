@@ -90,7 +90,7 @@
   #         slack_channel: "#vm_template_patching"
   #         # item: cb-win2019x64-base
   #         # templatepatchingstatus: Failed
-  #         # vcenter_hostname: va-vcnterlab1.ad.ea.com
+  #         # vcenter_hostname: 
   #         # "{{slack_api_token}}"
   #         # slack_token: "T039ZEK3W/B01D1S09KM2/0oBg21qJmJrSt5ROSWJRMyzj"
   #     slack: 
