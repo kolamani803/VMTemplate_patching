@@ -117,7 +117,7 @@
               
               - name: Centos Upgrade
                 vars:
-                  registrationcmd: 'sudo /usr/sbin/rhnreg_ks --force --serverUrl=https://swalk-master-sjc.ad.ea.com/XMLRPC --sslCACert=/usr/share/rhn/RHN-ORG-TRUSTED-SSL-CERT --activationkey=4-fb0a8b2f9ddede0e3a731de1502f689d'
+                  registrationcmd: 'sudo /usr/sbin/rhnreg_ks --force --serverUrl=https://<server_url>/XMLRPC --sslCACert=/usr/share/rhn/RHN-ORG-TRUSTED-SSL-CERT --activationkey=********************
                 include: roles/centos/tasks/main.yml
                 delegate_to: '{{ vmname }}'
                 when: summary.config.guestFullName is search('CentOS')
