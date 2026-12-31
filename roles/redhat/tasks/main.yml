@@ -121,10 +121,3 @@
         - set_fact:
             templatepatchingstatus: Failed Redhat patching at satellite registration
 
-      
-      # - name: Registering back to Spacewalk
-      #   vars:
-      #     registrationcmd: 'sudo /usr/sbin/rhnreg_ks --force --serverUrl=https://swalk-master-sjc.ad.ea.com/XMLRPC --sslCACert=/usr/share/rhn/RHN-ORG-TRUSTED-SSL-CERT  --activationkey=4-d72da765282d6f49ac8c150a0a23fdc7'
-      #   shell: '{{ registrationcmd }}'
-      #   register: registration
-
