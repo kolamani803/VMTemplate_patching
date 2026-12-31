@@ -1,4 +1,4 @@
 roles:
     - name: ERPM_Roles
-      src: git@gitlab.ea.com:arajawat/general-roles.git
+      src: git@gitlab.com:kmani/general-roles.git
       scm: git
